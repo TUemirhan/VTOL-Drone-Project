@@ -27,6 +27,14 @@ Our primary objective is to design, build, and program a functional scale VTOL d
 
 ---
 
+## 🎖️ Defense Industry Mission Specifications
+
+*   **Mission Profile:** ISR (Intelligence, Surveillance, and Reconnaissance)
+*   **Launch Capability:** Zero-footprint vertical launch (no runway or catapult required for tactical deployment).
+*   **Payload Requirements:** Mimic a gyro-stabilized electro-optical/infrared (EO/IR) camera gimbal for daytime and thermal imaging. 
+*   **Data Link System:** Secure telemetry transmission to a Ground Control Station (GCS).
+*   **Fail-Safe Protocols:** Autonomous Return-To-Home (RTH) on signal loss or low battery to prevent asset capture.
+
 
 ## 📊 Quick Links & Resources
 *   **Component & Weight Tracker:** [Link to our Hardware Google Sheet]
