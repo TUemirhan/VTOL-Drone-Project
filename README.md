@@ -35,6 +35,10 @@ Our primary objective is to design, build, and program a functional scale VTOL d
 *   **Data Link System:** Secure telemetry transmission to a Ground Control Station (GCS).
 *   **Fail-Safe Protocols:** Autonomous Return-To-Home (RTH) on signal loss or low battery to prevent asset capture.
 
+---
+
+*   **Dual-Launch Versatility:** Optimized for both expeditionary VTOL (Zero-Footprint Vertical Launch) and high-efficiency CTOL (Conventional Take-Off and Landing) runway operations to extend mission range.
+
 
 ## 📊 Quick Links & Resources
 *   **Component & Weight Tracker:** [Link to our Hardware Google Sheet]
